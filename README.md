@@ -1,8 +1,8 @@
 # IOS Emoji + Persian Emoji 🦁🌞
 
-A Magisk / KernelSU module that converts Android emojis to iOS emojis and redesigns selected emojis in a Persian/Iranian style.
+A Magisk / KernelSU / KernelSU Next module that converts Android emojis to iOS emojis and redesigns selected emojis in a Persian/Iranian style.
 
-ماژول Magisk / KernelSU برای تبدیل ایموجی‌های اندروید به ایموجی‌های iOS و بازطراحی بعضی ایموجی‌ها به سبک ایرانی.
+ماژول Magisk / KernelSU / KernelSU Next برای تبدیل ایموجی‌های اندروید به ایموجی‌های iOS و بازطراحی بعضی ایموجی‌ها به سبک ایرانی.
 
 ---
 
@@ -26,11 +26,11 @@ A Magisk / KernelSU module that converts Android emojis to iOS emojis and redesi
 
 ### Installation
 1. Download `Persian_Emoji_v5.2.zip` from the links above.
-2. Open **Magisk** (version `30000` or newer) or **KernelSU** and go to **Modules**.
+2. Open **Magisk** (version `30000` or newer), **KernelSU**, or **KernelSU Next** and go to **Modules**.
 3. Tap **Install from storage**, select `Persian_Emoji_v5.2.zip`, and wait for installation to finish.
 4. Reboot your device.
 
-> **KernelSU Note:** For KernelSU, be sure to use a Metamodule, preferably **Hybrid Mount**.
+> **⚠️ Important (KernelSU & KernelSU Next):** If you are using **KernelSU** or **KernelSU Next**, you **MUST** flash a **Mount module** (Metamodule — preferably **Hybrid Mount**) for this module to work properly.
 
 ### Changelog & Updates
 - **Changelog:** [changelog.md](https://github.com/BS1388/Persian_Emoji/blob/main/changelog.md)
@@ -58,15 +58,15 @@ A Magisk / KernelSU module that converts Android emojis to iOS emojis and redesi
 
 ### نصب
 1. فایل `Persian_Emoji_v5.2.zip` را از یکی از لینک‌های بالا دانلود کنید.
-2. برنامه **Magisk** (حداقل نسخه `30000`) یا **KernelSU** را باز کرده و به بخش **Modules** بروید.
+2. برنامه **Magisk** (حداقل نسخه `30000`)، **KernelSU** یا **KernelSU Next** را باز کرده و به بخش **Modules** بروید.
 3. گزینه **Install from storage** را بزنید، فایل `Persian_Emoji_v5.2.zip` را انتخاب کنید و منتظر پایان نصب بمانید.
 4. دستگاه را ریبوت کنید.
 
-> **نکته KernelSU:** حتماً برای KernelSU از ماژول Metamodule، ترجیحاً **Hybrid Mount** استفاده بکنید.
+> **⚠️ نکته بسیار مهم (KernelSU و KernelSU Next):** اگر از **KernelSU** یا **KernelSU Next** استفاده می‌کنید، برای اینکه ماژول به‌درستی کار کند **حتماً باید ماژول Mount** (Metamodule، ترجیحاً **Hybrid Mount**) را فلش کنید.
 
 ### تغییرات و آپدیت
 - **لیست تغییرات:** [changelog.md](https://github.com/BS1388/Persian_Emoji/blob/main/changelog.md)
 - **فایل آپدیت (JSON):** [`update.json`](https://raw.githubusercontent.com/BS1388/Persian_Emoji/main/update.json)
 
 ### Channel / کانال تلگرام
-- **Persian Magisk:** [@Persian_Magisk](https://t.me/Persian_Magisk)# IOS Emoji + Persian Emoji 🦁🌞
+- **Persian Magisk:** [@Persian_Magisk](https://t.me/Persian_Magisk)
